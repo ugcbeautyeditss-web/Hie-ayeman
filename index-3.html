@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Friendship Day, Ayman ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:Georgia,serif;overflow:hidden}
+.slide{display:none;position:absolute;inset:0;background:linear-gradient(135deg,#000,#250012,#ffb6c1)}
+.slide.active{display:block}
+img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+width:85%;max-width:700px;background:rgba(0,0,0,.45);padding:28px;border-radius:24px;
+text-align:center}
+h1{color:#ff4f9a;font-size:2.3rem;margin-bottom:18px}
+p{color:#ffc0cb;font-size:1.2rem;line-height:1.8}
+button{margin-top:25px;padding:12px 30px;border:none;border-radius:30px;background:#ff4f9a;color:#fff;font-size:18px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<div class="slide active">
+<div class="overlay"></div>
+<div class="text">
+<h1>💖 Happy Friendship Day, Ayman 💖</h1>
+<p>Surprise!! I wanted to make this Friendship Day a little more special for you. 🤍</p>
+<button onclick="nextSlide()">Next ➜</button>
+</div>
+</div>
+
+<div class="slide">
+<img src="1000035000.jpg"><div class="overlay"></div>
+<div class="text">
+<h1>My Favourite Chaos 🌸</h1>
+<p>You are the chaos to my colourful life. Every laugh, every random conversation and every memory with you somehow becomes my favourite one.</p>
+<button onclick="nextSlide()">Next ➜</button>
+</div></div>
+
+<div class="slide">
+<img src="1000034997.jpg"><div class="overlay"></div>
+<div class="text">
+<h1>Always My Bestie ❤️</h1>
+<p>No matter how many friends I make, you'll always stay at the top. Nobody can replace your place in my heart. Thank you for always being there for me.</p>
+<button onclick="nextSlide()">Next ➜</button>
+</div></div>
+
+<div class="slide">
+<img src="1000034998.jpg"><div class="overlay"></div>
+<div class="text">
+<h1>Thank You 🤍</h1>
+<p>Thank you for every laugh, every hug, every silly moment and every memory. Life would've been so boring without you.</p>
+<button onclick="nextSlide()">Next ➜</button>
+</div></div>
+
+<div class="slide">
+<img src="1000034999.jpg"><div class="overlay"></div>
+<div class="text">
+<h1>Forever? 💕</h1>
+<p>Here's to more memories, more adventures, more laughter and a friendship that never fades. Happy Friendship Day, Ayman. Love you always. 🌷</p>
+<button onclick="location.reload()">Replay ↻</button>
+</div></div>
+
+<script>
+let s=document.querySelectorAll('.slide'),i=0;
+function nextSlide(){s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active');}
+</script>
+</body></html>
